@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4",
-  "file": "apk/Kamera-0.4.apk",
-  "notes": "Livebild ohne ständiges Neuverbinden, ruhigerer Joystick, heller Modus, automatische Verfolgung in der Grundposition."
+  "versionCode": 5,
+  "versionName": "0.5",
+  "file": "apk/Kamera-0.5.apk",
+  "notes": "Neu: Aufnahmen von der Speicherkarte laden (Reiter Clips) und Meldung bei Bewegung (Reiter Kamera)."
 }
