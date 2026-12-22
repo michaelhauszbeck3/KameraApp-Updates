@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "0.5",
-  "file": "apk/Kamera-0.5.apk",
-  "notes": "Neu: Aufnahmen von der Speicherkarte laden (Reiter Clips) und Meldung bei Bewegung (Reiter Kamera)."
+  "versionCode": 6,
+  "versionName": "0.6",
+  "file": "apk/Kamera-0.6.apk",
+  "notes": "Meldung bei Bewegung funktioniert jetzt über die Tapo-Schnittstelle der Kamera."
 }
