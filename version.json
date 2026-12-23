@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.6",
-  "file": "apk/Kamera-0.6.apk",
-  "notes": "Meldung bei Bewegung funktioniert jetzt über die Tapo-Schnittstelle der Kamera."
+  "versionCode": 7,
+  "versionName": "0.7",
+  "file": "apk/Kamera-0.7.apk",
+  "notes": "Neue Clips werden automatisch zu Google Drive hochgeladen. Einschalten: Einstellungen, ganz unten „Mit Google Drive verbinden“."
 }
