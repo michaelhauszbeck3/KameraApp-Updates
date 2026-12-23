@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7",
-  "file": "apk/Kamera-0.7.apk",
-  "notes": "Neue Clips werden automatisch zu Google Drive hochgeladen. Einschalten: Einstellungen, ganz unten „Mit Google Drive verbinden“."
+  "versionCode": 8,
+  "versionName": "0.8",
+  "file": "apk/Kamera-0.8.apk",
+  "notes": "Neuer Knopf oben: Aufnahme der Kamera ein- und ausschalten. In den Einstellungen kannst du die Clips in Google Drive direkt öffnen und siehst, wann zuletzt gesucht wurde."
 }
