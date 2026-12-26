@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "file": "apk/Kamera-0.9.apk",
-  "notes": "Steuerkreuz statt Joystick: Pfeil halten zum Schwenken, kurz tippen für ein kleines Stück."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "file": "apk/Kamera-0.10.apk",
+  "notes": "Clips laufen jetzt direkt in der App, auch am vivo. Pfeil kurz tippen: kleiner Schritt. Pfeil halten: langsames Schwenken. Weniger Hänger beim Livebild."
 }
