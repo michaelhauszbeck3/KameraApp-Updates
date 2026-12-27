@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "file": "apk/Kamera-0.11.apk",
-  "notes": "Clips aus Google Drive ansehen, ohne sie herunterzuladen, auch unterwegs ohne VPN. Mit „Speichern“ kommen sie auf Wunsch in die Galerie."
+  "versionCode": 12,
+  "versionName": "0.12",
+  "file": "apk/Kamera-0.12.apk",
+  "notes": "Zoom: Mit zwei Fingern ins Bild hineinzoomen, im Livebild und in den Clips. Doppeltippen vergrößert und setzt wieder zurück."
 }
