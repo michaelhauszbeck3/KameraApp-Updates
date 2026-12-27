@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "file": "apk/Kamera-0.10.apk",
-  "notes": "Clips laufen jetzt direkt in der App. Pfeil kurz tippen: kleiner Schritt. Pfeil halten: langsames Schwenken. Weniger Hänger beim Livebild."
+  "versionCode": 11,
+  "versionName": "0.11",
+  "file": "apk/Kamera-0.11.apk",
+  "notes": "Clips aus Google Drive ansehen, ohne sie herunterzuladen, auch unterwegs ohne VPN. Mit „Speichern“ kommen sie auf Wunsch in die Galerie."
 }
