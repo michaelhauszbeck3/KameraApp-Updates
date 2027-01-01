@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "file": "apk/Kamera-0.12.apk",
-  "notes": "Zoom: Mit zwei Fingern ins Bild hineinzoomen, im Livebild und in den Clips. Doppeltippen vergrößert und setzt wieder zurück."
+  "versionCode": 13,
+  "versionName": "0.13",
+  "file": "apk/Kamera-0.13.apk",
+  "notes": "Automatische Überwachung: Die Kamera nimmt auf, wenn das Handy weg ist oder zu einstellbaren Uhrzeiten. Zu finden im Reiter „Kamera“, am Anfang ist alles aus."
 }
